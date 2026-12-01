@@ -34,5 +34,5 @@ Preconditions:
 
 - **Home**, **Projects**, and **Writing** each match two links. `--nth 0` is the header. `--nth 1` is the footer. Omitting `--nth` fails the command.
 - The 404 title is applied in the browser after the heading paints. `read title --expect` waits for it. A single unread title can still be `Shaurya Jha` for a moment.
-- Social and project links leave this origin in a new tab. Do not follow them as proof of this site.
+- Project links open in a new tab. Social links do too, except Email. Email is a mailto link. Do not follow them as proof of this site.
 - The writing titles come from the mock seed. A doctor failure that lacks `A Rich Post` means the home page never became usable.
