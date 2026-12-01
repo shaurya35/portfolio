@@ -27,5 +27,5 @@ Preconditions:
 ## Gotchas
 
 - The button's accessible name does not change when the theme changes. Read `theme`, not the button label.
-- A profile that already stored a theme will not start on light. `launch` uses a fresh profile. Do not reuse a run whose browser was left on dark unless the recipe sets the theme it needs.
+- A stored theme comes back as stored. Dark starts dark. Light starts light. `launch` uses a fresh profile. Do not reuse a run whose browser was left on dark unless the recipe sets the theme it needs.
 - The theme button is not one of the duplicated nav links. Do not pass `--nth` for it.
